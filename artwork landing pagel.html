@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A considered collection of original artwork, presented by the artist.">
+<meta name="theme-color" content="#f5f1e9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atelier Écru — Art & Objects">
+<meta property="og:description" content="A considered collection of original artwork, presented by the artist.">
+<title>Atelier Écru — Art & Objects</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f5f1e9'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%2324231f'%3E%C3%86%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--paper:#f5f1e9;--ink:#24231f;--muted:#6b675f;--line:#dcd5c9;--white:#fffdf9;--accent:#a58d72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}[hidden]{display:none!important}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.wrap{width:min(1160px,calc(100% - 56px));margin:auto}section[id]{scroll-margin-top:82px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(245,241,233,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.header-inner{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Playfair Display",serif;font-size:22px;letter-spacing:.04em}.brand small{display:block;font:9px "DM Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:-3px}.nav{display:flex;gap:30px;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.nav a{transition:opacity .2s,color .2s,border-color .2s}.nav a:hover{opacity:.55}.nav a:not(.contact-link)[aria-current="true"]{border-bottom:1px solid var(--accent);padding-bottom:3px}.nav .contact-link{border:1px solid var(--ink);padding:10px 16px}.nav .contact-link[aria-current="true"]{color:var(--ink);border-color:var(--accent)}.menu{display:none;width:34px;height:34px;padding:0;background:none;border:0;cursor:pointer;position:relative}.menu span,.menu span:before,.menu span:after{content:"";position:absolute;left:6px;width:22px;height:1px;background:var(--ink);transition:transform .25s ease,opacity .2s ease}.menu span{top:16px}.menu span:before{top:-7px}.menu span:after{top:7px}.menu[aria-expanded="true"] span{background:transparent}.menu[aria-expanded="true"] span:before{transform:translateY(7px) rotate(45deg)}.menu[aria-expanded="true"] span:after{transform:translateY(-7px) rotate(-45deg)}.scroll-progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--accent);transition:width .08s linear;pointer-events:none}
+
+.hero{padding:78px 0 70px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:70px;align-items:center}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}h1,h2,h3{font-family:"Playfair Display",serif;font-weight:400;line-height:1.13}h1{font-size:clamp(48px,6vw,78px);letter-spacing:-.035em;margin:20px 0 22px;max-width:570px}.hero-copy p{max-width:390px;color:var(--muted);font-size:14px}.actions{display:flex;gap:22px;align-items:center;margin-top:34px}.btn{display:inline-block;background:var(--ink);color:var(--white);padding:14px 22px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}.btn:hover{background:transparent;color:var(--ink)}.text-link{font-size:11px;border-bottom:1px solid var(--accent);padding-bottom:4px;transition:color .2s,border-color .2s}.text-link:hover{border-color:var(--ink)}.hero-art{position:relative;padding:0 28px 28px 0}.hero-art:after{content:"";position:absolute;right:0;bottom:0;width:75%;height:75%;border:1px solid var(--accent);z-index:0}.hero-art img{position:relative;z-index:1;width:100%;height:530px;object-fit:cover;display:block;filter:saturate(.78);transition:transform .8s cubic-bezier(.2,.7,.2,1)}.hero-art:hover img{transform:scale(1.015)}.image-note{position:absolute;z-index:2;bottom:42px;left:-22px;background:var(--paper);padding:12px 17px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+
+.section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.section h2{font-size:clamp(36px,4vw,52px);margin:10px 0 0}.section-intro{max-width:370px;color:var(--muted);font-size:13px}.gallery{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr) minmax(0,1fr);gap:22px;align-items:start}.art-card{min-width:0}.art-card:nth-child(2){margin-top:65px}.art-card:nth-child(3){margin-top:22px}.art-image{display:block;position:relative;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}.art-image img{width:100%;height:340px;object-fit:cover;display:block;filter:saturate(.78);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}.art-card:nth-child(2) .art-image img{height:400px}.art-card:nth-child(3) .art-image img{height:315px}.art-image:hover img,.art-image:focus-visible img{transform:scale(1.035);filter:saturate(.95)}.view-hint{position:absolute;left:14px;bottom:14px;background:var(--paper);padding:7px 12px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}.art-image:hover .view-hint,.art-image:focus-visible .view-hint{opacity:1;transform:none}.art-meta{display:flex;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid var(--line);margin-top:12px}.art-meta h3{font-size:19px;margin:0}.art-meta span{font-size:10px;color:var(--muted);padding-top:5px}
+
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:90px;align-items:center}.about img{width:100%;height:480px;object-fit:cover;filter:saturate(.7)}.about-copy p{max-width:490px;color:var(--muted)}.about-copy h2{max-width:460px}.signature{font-family:"Playfair Display",serif;font-style:italic;font-size:25px;margin-top:30px}
+
+.statement{padding:88px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.statement blockquote{font:clamp(27px,4vw,44px)/1.35 "Playfair Display",serif;max-width:790px;margin:0 auto}.statement p{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:24px}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px}.contact-copy p{color:var(--muted);max-width:390px}.contact-copy .direct-email{font-size:12px;margin-top:18px}.contact-copy .direct-email a{border-bottom:1px solid var(--accent);color:var(--ink)}.contact-form{display:grid;gap:17px}.field label{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}.field input,.field textarea{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:9px 0;outline:none;color:var(--ink);transition:border-color .2s}.field input:focus,.field textarea:focus{border-color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.form-note{font-size:10px;color:var(--muted);transition:color .2s}.form-note.is-visible{color:var(--ink)}footer{padding:26px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:10px}.social{display:flex;gap:18px}.social a{transition:color .2s}.social a:hover{color:var(--ink)}.wa{display:inline-flex;align-items:center;gap:8px;margin-top:22px;border-bottom:1px solid var(--line);padding-bottom:4px;font-size:11px;color:var(--ink);transition:border-color .2s}.wa:hover{border-color:var(--accent)}.wa svg{width:15px;height:15px;fill:currentColor}
+
+.lightbox{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:24px}.lightbox-backdrop{position:absolute;inset:0;background:rgba(36,35,31,.72);backdrop-filter:blur(4px)}.lightbox-panel{position:relative;display:grid;grid-template-columns:1.1fr .9fr;width:100%;max-width:900px;max-height:min(86vh,720px);background:var(--paper);box-shadow:0 30px 80px rgba(0,0,0,.22);overflow:hidden}.lightbox-media{background:var(--line)}.lightbox-media img{width:100%;height:100%;max-height:min(86vh,720px);object-fit:cover;display:block;filter:saturate(.8)}.lightbox-info{padding:46px 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.lightbox-info h3{font-size:34px;margin:12px 0 14px}.lightbox-info p{color:var(--muted);max-width:300px;margin:0 0 28px}.lightbox-close{position:absolute;top:14px;right:16px;z-index:2;width:34px;height:34px;border:0;background:var(--paper);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;transition:background .2s}.lightbox-close:hover{background:var(--line)}
+
+.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js [data-reveal].is-visible{opacity:1;transform:none}
+
+@media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.header-inner{height:72px}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:22px 28px 26px;z-index:5;flex-direction:column;align-items:flex-start;gap:20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(36,35,31,.06)}.nav.open{display:flex}.menu{display:block}.hero{padding:55px 0;grid-template-columns:1fr;gap:38px}.hero-art img{height:420px}.image-note{left:-8px}.section{padding:65px 0}.section-head{display:block}.section-intro{margin-top:18px}.gallery{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.art-card:nth-child(2),.art-card:nth-child(3){margin-top:0}.art-card:last-child{grid-column:1/-1;width:70%;margin:auto}.art-image img,.art-card:nth-child(2) .art-image img,.art-card:nth-child(3) .art-image img{height:260px}.about,.contact{grid-template-columns:1fr;gap:35px}.about img{height:380px}.statement{padding:65px 0}footer{gap:15px;flex-wrap:wrap}.lightbox-panel{grid-template-columns:1fr;max-height:90vh;overflow:auto}.lightbox-media img{height:280px;max-height:none}.lightbox-info{padding:28px 24px 32px}.lightbox-info h3{font-size:28px}.view-hint{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}.js [data-reveal]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#home">Atelier Écru<small>Art · Form · Feeling</small></a>
+    <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true"></span></button>
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">The artist</a><a href="#gallery">Selected works</a><a href="#contact">Contact</a><a class="contact-link" href="#contact">Enquire</a>
+    </nav>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-copy" data-reveal>
+    <div class="eyebrow">An independent artist's collection</div>
+    <h1>Art that invites you to <em>feel.</em></h1>
+    <p>A quiet space for thoughtful works, tactile details and moments of beauty. Discover a selection of pieces made to be lived with, looked at, and returned to.</p>
+    <div class="actions"><a class="btn" href="#gallery">Explore the collection</a><a class="text-link" href="#about">Meet the artist</a></div>
+  </div>
+  <div class="hero-art" data-reveal><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1200&q=85" alt="Framed fine art painting in a warm gallery setting" width="1200" height="1500" fetchpriority="high"><div class="image-note">A study in colour & quiet form</div></div>
+</section>
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="section-head" data-reveal><div><div class="eyebrow">A considered selection</div><h2>Selected works</h2></div><p class="section-intro">A small collection of pieces, each with its own presence and story. For availability, details or purchase enquiries, please get in touch.</p></div>
+    <div class="gallery">
+      <article class="art-card" data-reveal><button class="art-image" type="button" aria-label="View details for Soft Geometry, Study No. 01" data-title="Soft Geometry" data-study="Study No. 01" data-desc="An exploration of balance and restraint, where layered colour meets a quiet sense of structure." data-src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1200&q=85" data-alt="Abstract artwork with expressive colour"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=85" alt="Abstract artwork with expressive colour" width="900" height="1100" loading="lazy" decoding="async"><span class="view-hint">View piece</span></button><div class="art-meta"><h3>Soft Geometry</h3><span>Study No. 01</span></div></article>
+      <article class="art-card" data-reveal><button class="art-image" type="button" aria-label="View details for Earth &amp; Echo, Study No. 02" data-title="Earth &amp; Echo" data-study="Study No. 02" data-desc="Textured, grounded and unhurried — a conversation between pigment, surface and memory." data-src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1200&q=85" data-alt="Textured contemporary abstract painting"><img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=85" alt="Textured contemporary abstract painting" width="900" height="1100" loading="lazy" decoding="async"><span class="view-hint">View piece</span></button><div class="art-meta"><h3>Earth &amp; Echo</h3><span>Study No. 02</span></div></article>
+      <article class="art-card" data-reveal><button class="art-image" type="button" aria-label="View details for Still, Becoming, Study No. 03" data-title="Still, Becoming" data-study="Study No. 03" data-desc="A meditative composition in muted tones, holding space for the small shifts that shape a work." data-src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=1200&q=85" data-alt="Minimal abstract artwork in muted tones"><img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=900&q=85" alt="Minimal abstract artwork in muted tones" width="900" height="1100" loading="lazy" decoding="async"><span class="view-hint">View piece</span></button><div class="art-meta"><h3>Still, Becoming</h3><span>Study No. 03</span></div></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="wrap about">
+    <img src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=1000&q=85" alt="Quiet art studio with paintings and natural light" width="1000" height="1200" loading="lazy" decoding="async" data-reveal>
+    <div class="about-copy" data-reveal><div class="eyebrow">Behind the work</div><h2>A practice shaped by curiosity.</h2><p>I’m an artist drawn to the details that often go unnoticed — the movement of a line, the warmth of a surface, the emotion held in a colour. My work is an ongoing exploration of memory, material and the beauty of imperfection.</p><p>This space brings together selected pieces from my practice. Each work is made with care, and I hope you find something here that speaks to you.</p><div class="signature">The Artist</div></div>
+  </div>
+</section>
+<section class="statement"><div class="wrap" data-reveal><blockquote>“A work of art is never just something to see. It is something to experience.”</blockquote><p>Art · Presence · Perspective</p></div></section>
+<section class="section" id="contact">
+  <div class="wrap contact">
+    <div class="contact-copy" data-reveal><div class="eyebrow">Let's connect</div><h2>Found a piece that speaks to you?</h2><p>For purchase enquiries, artwork details, collaborations or simply to share a thought, I’d love to hear from you.</p><p class="direct-email">Or write directly to <a href="mailto:artist@example.com">artist@example.com</a>.</p><a class="wa" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener" aria-label="Contact the artist on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6a12 12 0 0 0 5.9 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.7-8.4ZM12.2 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.1 8.1 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.7 5.8 5.1c.8.3 1.4.5 1.8.6.8.2 1.5.2 2.1.1.7-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4-.2-.3-.5-.4Z"/></svg> WhatsApp enquiry</a></div>
+    <form class="contact-form" id="enquiry-form" data-email="artist@example.com" data-reveal>
+      <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Name" autocomplete="name"></div>
+      <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com" autocomplete="email"></div>
+      <div class="field"><label for="message">Your message</label><textarea id="message" name="message" required placeholder="Tell me which artwork caught your eye..."></textarea></div>
+      <button class="btn" type="submit">Send an enquiry</button><div class="form-note" id="form-note" role="status" aria-live="polite">This form opens your email app to send the enquiry.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span>© 2026 Atelier Écru. All rights reserved.</span><div class="social"><a href="#home">Back to top ↑</a><span>Made with intention</span></div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+  <div class="lightbox-backdrop" data-close></div>
+  <div class="lightbox-panel">
+    <button class="lightbox-close" type="button" aria-label="Close artwork view" data-close>×</button>
+    <div class="lightbox-media"><img id="lightbox-img" src="" alt=""></div>
+    <div class="lightbox-info">
+      <div class="eyebrow" id="lightbox-study"></div>
+      <h3 id="lightbox-title"></h3>
+      <p id="lightbox-desc"></p>
+      <button class="btn" type="button" id="lightbox-enquire">Enquire about this piece</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mobile navigation
+  const menu = document.querySelector('.menu');
+  const nav = document.getElementById('main-nav');
+  const closeMenu = () => {
+    menu.setAttribute('aria-expanded', 'false');
+    nav.classList.remove('open');
+  };
+  menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    menu.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('open', open);
+  });
+  nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('click', e => {
+    if (nav.classList.contains('open') && !nav.contains(e.target) && !menu.contains(e.target)) closeMenu();
+  });
+
+  // Scroll progress bar
+  const progress = document.querySelector('.scroll-progress');
+  let ticking = false;
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+    ticking = false;
+  };
+  addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  updateProgress();
+
+  // Reveal on scroll
+  const revealItems = document.querySelectorAll('[data-reveal]');
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealItems.forEach(el => el.classList.add('is-visible'));
+  } else {
+    const revealObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+    revealItems.forEach(el => revealObserver.observe(el));
+  }
+
+  // Active section in nav
+  const navLinks = [...nav.querySelectorAll('a')];
+  const sections = document.querySelectorAll('main section[id]');
+  if ('IntersectionObserver' in window) {
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(a => {
+          if (a.getAttribute('href') === '#' + entry.target.id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-30% 0px -55% 0px' });
+    sections.forEach(s => sectionObserver.observe(s));
+  }
+
+  // Artwork quick view
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbTitle = document.getElementById('lightbox-title');
+  const lbStudy = document.getElementById('lightbox-study');
+  const lbDesc = document.getElementById('lightbox-desc');
+  const lbEnquire = document.getElementById('lightbox-enquire');
+  let lastFocused = null;
+  let activeTitle = '';
+
+  const openLightbox = (trigger) => {
+    lastFocused = trigger;
+    activeTitle = trigger.dataset.title + ' (' + trigger.dataset.study + ')';
+    lbImg.src = trigger.dataset.src;
+    lbImg.alt = trigger.dataset.alt;
+    lbTitle.textContent = trigger.dataset.title;
+    lbStudy.textContent = trigger.dataset.study;
+    lbDesc.textContent = trigger.dataset.desc;
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lightbox.querySelector('.lightbox-close').focus();
+  };
+  const closeLightbox = () => {
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    lbImg.removeAttribute('src');
+    if (lastFocused) lastFocused.focus();
+  };
+  document.querySelectorAll('.art-image').forEach(btn => btn.addEventListener('click', () => openLightbox(btn)));
+  lightbox.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeLightbox));
+
+  // Keep keyboard focus inside the dialog
+  lightbox.addEventListener('keydown', e => {
+    if (e.key === 'Tab') {
+      const focusable = [...lightbox.querySelectorAll('button')];
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (!lightbox.hidden) closeLightbox();
+    else if (nav.classList.contains('open')) { closeMenu(); menu.focus(); }
+  });
+
+  // Enquiry flow: prefill the form from a specific artwork
+  const form = document.getElementById('enquiry-form');
+  const formNote = document.getElementById('form-note');
+  lbEnquire.addEventListener('click', () => {
+    closeLightbox();
+    const message = document.getElementById('message');
+    message.value = 'Hello, I would love to know more about "' + activeTitle + '" and its availability.';
+    document.getElementById('contact').scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+    formNote.textContent = 'Message prefilled — add your details and send.';
+    formNote.classList.add('is-visible');
+    setTimeout(() => document.getElementById('name').focus({ preventScroll: true }), prefersReduced ? 0 : 500);
+  });
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const subject = encodeURIComponent('Artwork enquiry from ' + d.get('name'));
+    const body = encodeURIComponent('Name: ' + d.get('name') + '\nEmail: ' + d.get('email') + '\n\n' + d.get('message'));
+    formNote.textContent = 'Your email app should open with your message ready to send.';
+    formNote.classList.add('is-visible');
+    location.href = 'mailto:' + form.dataset.email + '?subject=' + subject + '&body=' + body;
+  });
+})();
+</script>
+</body></html>
